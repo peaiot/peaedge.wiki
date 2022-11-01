@@ -2,7 +2,6 @@
 
 PeaEdge是一个物联网边缘网关软件，可以运行在各种支持Linux的嵌入式设备上，支持 linux X86_64, ARM, ARM64, Mips。
 
-## 系统架构
 
 <img width="921" alt="image" src="https://user-images.githubusercontent.com/377938/198872775-85a16ce9-a36e-4ee7-b6d2-94f3319f259c.png">
 
